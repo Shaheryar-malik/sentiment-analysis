@@ -1,0 +1,14 @@
+[project]
+name = "nlp-engineering"
+version = "0.1.0"
+description = "General AI-NLP application for sentiment analysis"
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = [
+    "nltk>=3.9.4",
+    "spacy>=3.8.13",
+    "streamlit>=1.55.0",
+    "transformers>=4.40.0",
+    "torch>=2.2.0",
+    "pandas>=2.2.0",
+]
